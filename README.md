@@ -157,30 +157,15 @@ I am a B.Tech Computer Science and Engineering student passionate about software
   </a>
 </p>
 
-<h3>Contact</h3>
 
-<a href="tel:6301052259" class="contact-btn">
-    📞 Contact Me: 6301052259
+<h3>📞 Contact</h3>
+
+<a href="tel:+916301052259">
+  <img src="https://img.shields.io/badge/CONTACT%20ME-6301052259-28a745?style=for-the-badge&logo=phone&logoColor=white" alt="Contact Me">
 </a>
 
-<style>
-.contact-btn {
-    display: inline-block;
-    background-color: #007bff;
-    color: white;
-    padding: 12px 25px;
-    text-decoration: none;
-    border-radius: 8px;
-    font-size: 16px;
-    font-weight: bold;
-    transition: 0.3s;
-}
 
-.contact-btn:hover {
-    background-color: #0056b3;
-    color: #ffffff;
-}
-</style>
+
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=karunakarganji83-web&style=flat-square&color=blue" alt="profile views" />
